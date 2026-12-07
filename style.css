@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    font-family: Arial, sans-serif;
+}
+.header {
+    /* border: 1px solid red; */
+    width: 100%;
+    background: black;
+    color: white;
+}
+.top-header {
+    /* border: 1px solid blue; */
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 35px;
+    gap: 25px;
+}
+.gender {
+    /* border: 1px solid yellow; */
+    display: flex;
+    gap: 25px;
+    position: relative;
+    left: 60px;
+    top: 3px;
+}
+.gender a {
+    color: white;
+    text-decoration: none;
+}
+.nav-bar a {
+    color: white;
+    text-decoration: none;
+}
+.search {
+    flex: 1;
+}
+.search input {
+    width: 70%;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 30px;
+    outline: none;
+    position: relative;
+    left: 150px;
+}
+.icons {
+    display: flex;
+    gap: 20px;
+    /* border: 1px solid red; */
+    font-size: 22px;
+    cursor: pointer;
+    width: 10%;
+}
+.nav-bar {
+    display: flex;
+    gap: 25px;
+    padding: 15px 35px;
+    border-top: 1px solid #444;
+}
+.nav-bar a {
+font-size: 13px;
+}
+.announcement {
+    background: #444;
+    color: white;
+    text-align: center;
+    padding: 13px;
+    font-weight: bold;
+    font-size: 13px;
+}
+.logo {
+    font-size: 50px;
+    font-weight: bold;
+}
